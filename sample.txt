@@ -1,0 +1,31 @@
+1. Initialize a local Git repository inside your workspace folder:
+git init
+
+2. Create a new file named practice.txt and write any content inside it:
+echo "Some content" > practice.txt
+
+3. Stage the newly created file so it becomes ready for commit:
+git add practice.txt
+
+4. Commit the staged file with a meaningful commit message:
+git commit -m "First commit"
+
+5. Connect your local repository to a GitHub repository named demo-repo using the remote URL (use your own URL):
+git remote add origin https://github.com/username/demo-repo.git
+
+6. Rename your current branch to main (your team uses "main" as the default branch):
+git branch -M main
+
+7. Push your local repository to GitHub for the first time:
+git push -u origin main
+
+8. After the push, update the practice.txt file by adding one more line of content
+
+9. Stage the updated file again:
+git add practice.txt
+
+10. Commit the update with an appropriate commit message:
+git commit -m "Updated practice.txt with new content"
+
+11. Push your newly updated changes to GitHub:
+git push 
